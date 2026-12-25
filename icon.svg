@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Persona call">
+  <defs>
+    <linearGradient id="pc-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#7d5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="17" fill="url(#pc-bg)"/>
+  <path d="M17 23.5c0-3 2.4-5.5 5.5-5.5h19c3 0 5.5 2.5 5.5 5.5v13c0 3-2.5 5.5-5.5 5.5H32.5L23 49v-7.3c-3.4-.6-6-3.6-6-7.2v-11z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M23 25.5v4M29 23v9M35 25v5M41 27v2" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

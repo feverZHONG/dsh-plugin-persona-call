@@ -1,0 +1,4 @@
+- insert:
+    - id: persona-call
+      name: '@feverZHONG/dsh-plugin-persona-call'
+      config: {}

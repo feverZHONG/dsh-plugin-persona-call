@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Persona call",
+    "description": "Make voice calls with a character inside DSH using official DeepSeek ASR, deepseek-flash, and TTS. The microphone stays monitored until manual hang-up: speaking during thinking or speech automatically interrupts, with hold/tap interjection also available. Every sentence types out at a controlled rhythm; the next appears only after the previous plays, continuing with prefetched TTS. Prompts require plain speech. Optional lookup, explicit local records, and summaries. No local tools or DSH session writes; roughly 200 characters is prompt guidance, not a hard limit."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "@feverZHONG/dsh-plugin-persona-call",
+  "version": "0.19.1",
+  "private": true,
+  "type": "module",
+  "description": "DSH voice-call plugin for persona conversations over official DeepSeek ASR, Messages (deepseek-flash) and TTS, with a phone-style extension dialer, local pinyin/initial T9 contact suggestions, role contacts, a right advanced-settings rail, per-role preset or generated opening greetings carried into call context, explicit answering-call voice framing, a focused call stage, latest-line captions, an in-call keypad with number-input and quick-confirm modes, continuous microphone monitoring, live in-call auto-interjection on/off with manual fallback, paced sentence reveal, optional lookup, local records with search, per-record titles and plaintext JSON backup/restore, and no local tools.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "voice",
+    "call",
+    "persona",
+    "deepseek"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node test/host.test.mjs && node test/client.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "shared",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE",
+    "LICENSE-DOCS",
+    "LICENSE-pinyin-pro.txt"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
