@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  },
+  "regions": [
+    {
+      "id": "hero",
+      "box": [
+        86,
+        42,
+        1300,
+        281
+      ]
+    },
+    {
+      "id": "feature-illustration-pill",
+      "box": [
+        1348,
+        71,
+        1515,
+        119
+      ]
+    },
+    {
+      "id": "opening-card",
+      "box": [
+        90,
+        326,
+        518,
+        758
+      ]
+    },
+    {
+      "id": "phone-card",
+      "box": [
+        574,
+        326,
+        1004,
+        758
+      ]
+    },
+    {
+      "id": "confirm-card",
+      "box": [
+        1060,
+        326,
+        1500,
+        758
+      ]
+    },
+    {
+      "id": "security-strip",
+      "box": [
+        83,
+        815,
+        760.97,
+        859
+      ]
+    },
+    {
+      "id": "author-credit",
+      "box": [
+        1132.65,
+        815,
+        1517,
+        859
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "dsh-plugin-persona-call",
+      "region": "hero",
+      "box": [
+        96,
+        58,
+        432.27,
+        83
+      ]
+    },
+    {
+      "text": "角色语音通话",
+      "region": "hero",
+      "box": [
+        95,
+        110,
+        606,
+        194
+      ]
+    },
+    {
+      "text": "接通有开场 · 电话里的语境 · 快捷确认 · T9 拨号",
+      "region": "hero",
+      "box": [
+        96,
+        211,
+        779.12,
+        240
+      ]
+    },
+    {
+      "text": "功能示意",
+      "region": "feature-illustration-pill",
+      "box": [
+        1400,
+        83,
+        1495,
+        107
+      ]
+    },
+    {
+      "text": "接通，有开场",
+      "region": "opening-card",
+      "box": [
+        137,
+        349,
+        328,
+        382
+      ]
+    },
+    {
+      "text": "先听见角色，再开始说话",
+      "region": "opening-card",
+      "box": [
+        118,
+        403,
+        338,
+        423
+      ]
+    },
+    {
+      "text": "深",
+      "region": "opening-card",
+      "box": [
+        167,
+        499.5,
+        197,
+        528.5
+      ]
+    },
+    {
+      "text": "小深",
+      "region": "opening-card",
+      "box": [
+        238,
+        475,
+        288,
+        499
+      ]
+    },
+    {
+      "text": "预设 · 可编辑",
+      "region": "opening-card",
+      "box": [
+        238,
+        511,
+        347.72,
+        528
+      ]
+    },
+    {
+      "text": "喂，是我。你打电话来啦？",
+      "region": "opening-card",
+      "box": [
+        236.5,
+        560.5,
+        465.5,
+        581.5
+      ]
+    },
+    {
+      "text": "预设台词",
+      "region": "opening-card",
+      "box": [
+        170.5,
+        653.5,
+        238.5,
+        670.5
+      ]
+    },
+    {
+      "text": "角色即兴",
+      "region": "opening-card",
+      "box": [
+        278.5,
+        653.5,
+        346.5,
+        670.5
+      ]
+    },
+    {
+      "text": "可关闭",
+      "region": "opening-card",
+      "box": [
+        386.5,
+        653.5,
+        437.5,
+        670.5
+      ]
+    },
+    {
+      "text": "完整播完的开场才进入后续语境",
+      "region": "opening-card",
+      "box": [
+        192,
+        706,
+        416,
+        722
+      ]
+    },
+    {
+      "text": "电话里，只能听见",
+      "region": "phone-card",
+      "box": [
+        605,
+        350,
+        858,
+        383
+      ]
+    },
+    {
+      "text": "看不到屏幕，也看不到表情",
+      "region": "phone-card",
+      "box": [
+        602,
+        403,
+        842,
+        423
+      ]
+    },
+    {
+      "text": "只能听见",
+      "region": "phone-card",
+      "box": [
+        639.5,
+        613.5,
+        707.5,
+        630.5
+      ]
+    },
+    {
+      "text": "可被打断",
+      "region": "phone-card",
+      "box": [
+        746.5,
+        613.5,
+        814.5,
+        630.5
+      ]
+    },
+    {
+      "text": "听不清会问",
+      "region": "phone-card",
+      "box": [
+        854,
+        613.5,
+        938,
+        630.5
+      ]
+    },
+    {
+      "text": "电话框架是边界，不是安全沙箱",
+      "region": "phone-card",
+      "box": [
+        670.5,
+        674,
+        907.5,
+        691
+      ]
+    },
+    {
+      "text": "快捷确认，一按就答",
+      "region": "confirm-card",
+      "box": [
+        1107,
+        349,
+        1395,
+        382
+      ]
+    },
+    {
+      "text": "1 确认 / 2 取消，也可以直接说",
+      "region": "confirm-card",
+      "box": [
+        1089,
+        403,
+        1356.6,
+        424
+      ]
+    },
+    {
+      "text": "1",
+      "region": "confirm-card",
+      "box": [
+        1168.5,
+        467,
+        1192.5,
+        513
+      ]
+    },
+    {
+      "text": "确认",
+      "region": "confirm-card",
+      "box": [
+        1155.5,
+        549,
+        1205.5,
+        574
+      ]
+    },
+    {
+      "text": "2",
+      "region": "confirm-card",
+      "box": [
+        1363,
+        467,
+        1396,
+        513
+      ]
+    },
+    {
+      "text": "取消",
+      "region": "confirm-card",
+      "box": [
+        1354.5,
+        549,
+        1404.5,
+        574
+      ]
+    },
+    {
+      "text": "语音同样可行",
+      "region": "confirm-card",
+      "box": [
+        1172.44,
+        627,
+        1268.44,
+        643
+      ]
+    },
+    {
+      "text": "无 DTMF 音",
+      "region": "confirm-card",
+      "box": [
+        1304.44,
+        627,
+        1387.56,
+        643
+      ]
+    },
+    {
+      "text": "只有两种固定含义，不会自动执行动作",
+      "region": "confirm-card",
+      "box": [
+        1144,
+        680,
+        1416,
+        696
+      ]
+    },
+    {
+      "text": "无本地工具",
+      "region": "security-strip",
+      "box": [
+        145,
+        824.5,
+        270,
+        849.5
+      ]
+    },
+    {
+      "text": " · 记录仅手动保存 · 快捷确认不是 DTMF",
+      "region": "security-strip",
+      "box": [
+        284.63,
+        824.5,
+        739.82,
+        849.5
+      ]
+    },
+    {
+      "text": "作者：莉娅 · @feverZHONG",
+      "region": "author-credit",
+      "box": [
+        1170.65,
+        824,
+        1494.79,
+        850
+      ]
+    }
+  ]
+}

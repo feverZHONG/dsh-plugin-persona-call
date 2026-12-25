@@ -6,6 +6,12 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 
 > **v0.19.1 (2026-12-26) open-source test release**: all 66 automated tests pass and the dial page was reloaded and visually checked in the real DSH desktop window. Real echo, long calls, TTS listening quality, model role-play, and key semantics still need real-use validation; a 0.x version is not a claim of reliable full-duplex maturity.
 
+## Illustration
+
+![Feature illustration: an optional character opening, audio-only phone-call framing, and fixed 1 Confirm / 2 Cancel quick keys](https://raw.githubusercontent.com/feverZHONG/dsh-plugin-persona-call/main/docs/images/feature-overview.en.png)
+
+*Feature illustration, not an actual UI screenshot. Installed DSH typography, voices, and rendering may differ.*
+
 ## Features
 
 - **Voice calls:** after starting a call and granting microphone permission, the plugin acquires one microphone track for the call until hang-up, leaving the panel, or recovery failure. It keeps listening while transcribing, thinking, and speaking; normal listening sends automatically after about 1 second of silence, or via **Done speaking**.

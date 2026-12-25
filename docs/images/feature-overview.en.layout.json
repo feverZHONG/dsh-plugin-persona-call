@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  },
+  "regions": [
+    {
+      "id": "hero",
+      "box": [
+        86,
+        42,
+        1300,
+        281
+      ]
+    },
+    {
+      "id": "feature-illustration-pill",
+      "box": [
+        1239.45,
+        71,
+        1515,
+        119
+      ]
+    },
+    {
+      "id": "opening-card",
+      "box": [
+        90,
+        326,
+        518,
+        758
+      ]
+    },
+    {
+      "id": "phone-card",
+      "box": [
+        574,
+        326,
+        1004,
+        758
+      ]
+    },
+    {
+      "id": "confirm-card",
+      "box": [
+        1060,
+        326,
+        1500,
+        758
+      ]
+    },
+    {
+      "id": "security-strip",
+      "box": [
+        83,
+        815,
+        898.95,
+        859
+      ]
+    },
+    {
+      "id": "author-credit",
+      "box": [
+        1200.42,
+        815,
+        1517,
+        859
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "dsh-plugin-persona-call",
+      "region": "hero",
+      "box": [
+        96,
+        58,
+        432.27,
+        83
+      ]
+    },
+    {
+      "text": "Persona Call",
+      "region": "hero",
+      "box": [
+        93,
+        113,
+        615.45,
+        179
+      ]
+    },
+    {
+      "text": "Optional opening · phone-call framing · quick confirm · T9 dialing",
+      "region": "hero",
+      "box": [
+        96,
+        211,
+        986.56,
+        241
+      ]
+    },
+    {
+      "text": "Feature illustration",
+      "region": "feature-illustration-pill",
+      "box": [
+        1292.45,
+        86,
+        1495,
+        104
+      ]
+    },
+    {
+      "text": "An opening first",
+      "region": "opening-card",
+      "box": [
+        136,
+        349,
+        382.22,
+        380
+      ]
+    },
+    {
+      "text": "Hear the character before you speak",
+      "region": "opening-card",
+      "box": [
+        119,
+        403,
+        447.76,
+        423
+      ]
+    },
+    {
+      "text": "S",
+      "region": "opening-card",
+      "box": [
+        173.5,
+        502,
+        190.5,
+        526
+      ]
+    },
+    {
+      "text": "Xiao Shen",
+      "region": "opening-card",
+      "box": [
+        237,
+        475,
+        354.71,
+        494
+      ]
+    },
+    {
+      "text": "Preset · editable",
+      "region": "opening-card",
+      "box": [
+        239,
+        511,
+        361.48,
+        525
+      ]
+    },
+    {
+      "text": "Hey, it’s me. What’s up?",
+      "region": "opening-card",
+      "box": [
+        250.09,
+        561.5,
+        451.91,
+        580.5
+      ]
+    },
+    {
+      "text": "Preset line",
+      "region": "opening-card",
+      "box": [
+        152.94,
+        655,
+        232.02,
+        669
+      ]
+    },
+    {
+      "text": "Improvise",
+      "region": "opening-card",
+      "box": [
+        273.06,
+        653,
+        348,
+        671
+      ]
+    },
+    {
+      "text": "Optional",
+      "region": "opening-card",
+      "box": [
+        388.74,
+        653,
+        455.36,
+        671
+      ]
+    },
+    {
+      "text": "Only a completed opening enters later context",
+      "region": "opening-card",
+      "box": [
+        134.86,
+        706,
+        473.14,
+        722
+      ]
+    },
+    {
+      "text": "A call you can only hear",
+      "region": "phone-card",
+      "box": [
+        601,
+        350,
+        937.69,
+        380
+      ]
+    },
+    {
+      "text": "No screen, no faces, only voice",
+      "region": "phone-card",
+      "box": [
+        603,
+        403,
+        866.38,
+        422
+      ]
+    },
+    {
+      "text": "Audio only",
+      "region": "phone-card",
+      "box": [
+        607.49,
+        613,
+        692.84,
+        631
+      ]
+    },
+    {
+      "text": "Interruptible",
+      "region": "phone-card",
+      "box": [
+        731.68,
+        613,
+        827.64,
+        631
+      ]
+    },
+    {
+      "text": "Ask to repeat",
+      "region": "phone-card",
+      "box": [
+        866.23,
+        613.5,
+        970.76,
+        630.5
+      ]
+    },
+    {
+      "text": "Framing is guidance, not a sandbox",
+      "region": "phone-card",
+      "box": [
+        660.36,
+        674,
+        917.64,
+        690
+      ]
+    },
+    {
+      "text": "One press to confirm",
+      "region": "confirm-card",
+      "box": [
+        1107,
+        349,
+        1400.85,
+        379
+      ]
+    },
+    {
+      "text": "1 Confirm / 2 Cancel, or just say it",
+      "region": "confirm-card",
+      "box": [
+        1088,
+        403,
+        1391.83,
+        423
+      ]
+    },
+    {
+      "text": "1",
+      "region": "confirm-card",
+      "box": [
+        1168.5,
+        467,
+        1192.5,
+        513
+      ]
+    },
+    {
+      "text": "Confirm",
+      "region": "confirm-card",
+      "box": [
+        1133.14,
+        549,
+        1227.86,
+        568
+      ]
+    },
+    {
+      "text": "2",
+      "region": "confirm-card",
+      "box": [
+        1363,
+        467,
+        1396,
+        513
+      ]
+    },
+    {
+      "text": "Cancel",
+      "region": "confirm-card",
+      "box": [
+        1341.65,
+        549,
+        1417.35,
+        568
+      ]
+    },
+    {
+      "text": "Voice works too",
+      "region": "confirm-card",
+      "box": [
+        1147.03,
+        629,
+        1263.88,
+        641
+      ]
+    },
+    {
+      "text": "No DTMF tones",
+      "region": "confirm-card",
+      "box": [
+        1299.61,
+        629.5,
+        1411.8,
+        640.5
+      ]
+    },
+    {
+      "text": "Two fixed answers only; nothing runs automatically",
+      "region": "confirm-card",
+      "box": [
+        1093.98,
+        680,
+        1466.02,
+        696
+      ]
+    },
+    {
+      "text": "No local tools",
+      "region": "security-strip",
+      "box": [
+        146,
+        828,
+        295.09,
+        846
+      ]
+    },
+    {
+      "text": " · Records only when saved · Quick keys are not DTMF",
+      "region": "security-strip",
+      "box": [
+        302.03,
+        828,
+        877.89,
+        852
+      ]
+    },
+    {
+      "text": "By Liya · @feverZHONG",
+      "region": "author-credit",
+      "box": [
+        1239.42,
+        825,
+        1495.27,
+        849
+      ]
+    }
+  ]
+}
