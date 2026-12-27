@@ -1,10 +1,10 @@
 # Persona Call (persona-call)
 
-[中文](README.md) · Open-source DSH 0.x plugin · Current version **0.19.3**
+[中文](README.md) · Open-source DSH 0.x plugin · Current version **0.19.4**
 
 Have voice calls with characters inside DeepSeek Harness (DSH). The browser handles microphone capture, voice input, and playback; the Host uses DSH's `ctx.deepseekAuth` to call the official ASR, Messages, and TTS services. Not an npm package: install it as a DSH plugin from source. Currently targets Windows DSH Desktop `0.4.0-rc.1`.
 
-> **v0.19.3 (2026-12-27) theme-contrast fix**: selected tabs, primary buttons, the send button, and the main in-call dock button now use a brand-tinted surface with `--dsw-alias-label-primary` text instead of `--dsw-alias-bg-base`, which wallpaper themes can make transparent. The DSH 0.4.0-rc.1 engine support from v0.19.2 is unchanged. No feature, prompt, or storage change. All 67 automated tests pass; the plugin was reloaded and its dial page visually checked in DSH 0.4.0-rc.1 with the wallpaper engine active. Real echo, long calls, TTS listening quality, and model behavior still need live-use validation.
+> **v0.19.4 (2026-12-27) workbench documentation**: the UI hints and README now explain that the persona workbench comes from the separate, optional `dsh-plugin-persona-workbench` plugin and point to the existing entries: **Personas** in the sidebar and **Persona → Open workbench** above the chat input. No button, Host API, or storage change. All 68 automated tests pass. Real echo, long calls, TTS listening quality, and model behavior still need live-use validation.
 
 ## Illustration
 
@@ -21,14 +21,14 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 - **Phone-style dialer and Contacts:** large digits with conventional `ABC…WXYZ` legends; `*` deletes, `#` calls, `0` is the local quick character. Saved workbench characters get stable local extensions. Typing digits can find the current character by Chinese full pinyin/initials or Latin letters (for example 莉娅 at `54`/`59`; up to 12 digits and eight suggestions). Choosing a suggestion only fills the extension and previews the target; the green call key or `#` dials. An exact extension wins and `#` never guesses. Contacts lists only the local quick character and saved workbench characters—never system contacts.
 - **In-call keypad and quick confirmation:** the top **Keypad** button opens the in-call keypad. **Number input** composes one string of `0-9*#` (up to 32 characters) and sends one model turn. **Quick confirm** mode makes the large `1 Confirm` / `2 Cancel` keys or desktop keys 1/2 immediately send predefined structured replies with no Send press; other keys are inert in that mode, and the character must have finished its turn. Voice answers remain equivalent. No action is performed automatically; there are no DTMF tones or telephone network/IVR.
 - **Optional web lookup:** off by default and explicitly chosen per call. Uses only the official server-side `deepseek_web_search` / `deepseek_read_url` tools, shows real activity while running, and extracts sources only from real results; URLs and citation markers are not read aloud. A selected workbench character's saved context cannot be combined with lookup.
-- **Character workbench (optional):** explicitly selecting a saved persona-workbench character fetches a versioned read-only snapshot at the start/restart (character, enabled context, optional display avatar). It never reads unsaved drafts or writes the workbench. The last selected character id is kept only in this browser.
+- **Character workbench (optional):** explicitly selecting a saved `dsh-plugin-persona-workbench` character fetches a versioned read-only snapshot at the start/restart (character, enabled context, optional display avatar). It never reads unsaved drafts or writes the workbench. The last selected character id is kept only in this browser.
 - **Local records:** never saved automatically. After hang-up, a draft can be saved or discarded; saved records can be viewed, copied, deleted, renamed, searched, summarized with an explicit button, and exported/imported as a backup. All occur locally; text import is plaintext, strictly validated as a whole, merges only missing IDs without overwriting, needs a second confirmation to replace, and rejects overflow instead of truncating.
 - **Interface:** Dial / Contacts / Records plus a focused call stage; the right Advanced settings rail docks when wide and becomes a drawer when narrow. Layout follows the plugin's actual container, not whole-window viewport units.
 
 ## Install and use
 
 1. In DSH Desktop, open **Plugins → Add plugin** and point it at this plugin directory, or use `plugin_manager`'s `install_bundle` with the repository's absolute path. Enable it and refresh.
-2. Open **Persona Call** in the left sidebar → **Advanced settings**, edit the local quick character's name, description, and voice, then save. Select a saved workbench character explicitly to use one. DSH must authorize DeepSeek credentials for ASR, Messages, and TTS; use the credential recheck. Enable lookup only if you want web lookup for a local character.
+2. Open **Persona Call** in the left sidebar → **Advanced settings**, edit the local quick character's name, description, and voice, then save. To use a saved workbench character, first install and enable the separate, optional dsh-plugin-persona-workbench from DSH's Plugins page; create, edit, and save personas via **Personas** in the sidebar or **Persona → Open workbench** above the chat input, then select one explicitly here. DSH must authorize DeepSeek credentials for ASR, Messages, and TTS; use the credential recheck. Enable lookup only if you want web lookup for a local character.
 3. On **Dial**, press the green call key or choose a character in **Contacts**; enter an extension or T9 digits to search. Grant microphone permission and speak.
 4. While the character speaks you can interrupt by voice or manually; use **Call options → Auto interject** to toggle automatic interruption live. On hang-up choose to save or discard the record.
 
@@ -39,6 +39,14 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 | Transcribing, thinking, speaking | Request or playback in progress; microphone stays monitored and can interrupt | Hold/Tap interject / Stop this turn / Hang up |
 | Listening paused | Microphone track stays open but is not processed | Resume listening / Hang up |
 | In-call keypad | Paused listening with microphone retained; Number input or Quick confirm | Enter and send / Back to voice / Hang up |
+
+## Companion persona workbench (optional)
+
+The persona workbench is the separate, optional [dsh-plugin-persona-workbench](https://github.com/feverZHONG/dsh-plugin-persona-workbench) plugin. It creates, edits, and saves reusable personas and applies one per conversation; it is not part of this plugin.
+
+- **Choose a persona in persona-call:** open **Persona Call → Advanced settings → Role source (persona workbench)** in the sidebar. The last selection stays in this browser.
+- **Create or edit personas:** after installing and enabling the companion from DSH's Plugins page, open **Personas** in the sidebar, or use **Persona → Open workbench** above the chat input.
+- **Read-only boundary:** persona-call uses the `personaWorkbench` Host service v1 to read saved summaries and the current snapshot by id (persona, enabled context groups, optional display avatar). It never reads unsaved drafts or writes to the workbench. Without the plugin, or without a saved persona, the local quick persona remains available.
 
 ## Costs, limits, and scope
 
@@ -61,9 +69,10 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 | Item | Details |
 |:--|:--|
 | Package id | `@feverZHONG/dsh-plugin-persona-call` (code plugin: Host ESM + Web Client) |
-| Version | `0.19.3`, open-source 0.x; the npm-style id is a DSH package identifier, not an npm release |
+| Version | `0.19.4`, open-source 0.x; the npm-style id is a DSH package identifier, not an npm release |
 | Tested baseline | DSH `0.4.0-rc.1` Desktop (Windows), `engines.dsh: ^0.4.0-rc.1` |
 | Platform | Targets the DSH Desktop Web panel; other browsers/mobile unverified |
+| Optional companion | [dsh-plugin-persona-workbench](https://github.com/feverZHONG/dsh-plugin-persona-workbench); persona-call reads saved personas only through the read-only `personaWorkbench` Host service v1 and falls back to the local quick persona when unavailable |
 | External services | The configured DSH deployment's DeepSeek ASR, Messages (`deepseek-flash`), TTS; optional official server-side search/read |
 | Runtime dependencies | No third-party npm/Host dependencies; `pinyin-pro@3.29.5` is an MIT browser build vendored in `client-src/vendor` |
 | Host routes | Owner-only: `GET /persona-call/state`, `POST /persona-call/{transcribe,chat,speak,summarize}` |
@@ -71,8 +80,8 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 
 ## Verification
 
-- **67 automated tests pass** (client 49 + host 18): call state machine and fake-audio interruption, live automatic-interjection switch, preset/generated opening/context, quick-confirm keys, T9 pinyin/contacts, window sizes, record search/title/backup import safety, credential boundaries, and Host routes.
-- **Real DSH desktop window:** v0.19.3 was reloaded and its dial page visually checked in DSH 0.4.0-rc.1 with the wallpaper engine active; labels on selected tabs and other brand-tinted controls are readable. v0.19.2 already established the engine declaration and 0.4 interface compatibility.
+- **68 automated tests pass** (client 50 + host 18): call state machine and fake-audio interruption, live automatic-interjection switch, preset/generated opening/context, quick-confirm keys, T9 pinyin/contacts, window sizes, record search/title/backup import safety, credential boundaries, workbench hints, and Host routes.
+- **Real DSH desktop window:** v0.19.4 was reloaded in DSH 0.4.0-rc.1 with the wallpaper engine active; the advanced settings showed the new persona-workbench explanation and its existing entry points clearly, and the v0.19.3 brand-tinted control contrast fix remains effective.
 - Development probes used real DSH-authorized official ASR/Messages/TTS, lookup, and summary calls; those are historical diagnostics, not a continuous availability promise, and raw responses are not retained in this public repository.
 - **Not yet manually accepted:** real speaker/headphone echo and automatic-interruption thresholds, long-call stability, TTS listening continuity, touch and screen-reader behavior, Chinese input-method Enter, file-picker JSON import/export, model role-play and key interpretation, mobile/other OS. Fake-audio tests prove state and request boundaries only, not acoustics or model beliefs.
 

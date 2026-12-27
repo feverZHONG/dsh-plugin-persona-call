@@ -136,6 +136,18 @@ test('Chinese and English UI dictionaries have identical keys and readable value
   assert.equal(formatCallText(tZh, 'call.context', { turns: 3, more: '' }), '本通上下文：3 轮')
 })
 
+test('workbench and contacts hints name the companion plugin and its existing entry points', () => {
+  for (const lang of ['zh', 'en']) {
+    for (const key of ['workbench.hint', 'workbench.unavailable', 'contacts.hint']) {
+      assert.match(locales[lang][key], /dsh-plugin-persona-workbench/, `${lang} ${key} names the companion plugin`)
+    }
+  }
+  for (const key of ['workbench.hint', 'workbench.unavailable', 'contacts.hint']) {
+    assert.ok(locales.zh[key].includes('角色人设') && locales.zh[key].includes('打开工作台'), `zh ${key} points to existing entries`)
+    assert.ok(locales.en[key].includes('Personas') && locales.en[key].includes('Open workbench'), `en ${key} points to existing entries`)
+  }
+})
+
 test('profile storage validates data and falls back to a starter profile', () => {
   const memory = new Map()
   const storage = { getItem: key => memory.get(key) ?? null, setItem: (key, value) => memory.set(key, value) }
