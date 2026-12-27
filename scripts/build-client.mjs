@@ -25,6 +25,8 @@ const SECTIONS = [
   'keypad.js',
   't9.js',
   'call-view.js',
+  'preferences.js',
+  'icons.js',
   'page.js',
   'apply.js',
 ]
