@@ -516,14 +516,17 @@ test('controller handles missing audio support and restores idle state cleanly',
   controller.dispose()
 })
 
-test('brand-filled controls use the current theme base color for their text', () => {
+test('brand-tinted controls use label-primary text that survives transparent-base themes', () => {
   assert.equal(clientSource.includes('--dsw-alias-label-on-brand'), false)
+  assert.equal(clientSource.includes('color:var(--dsw-alias-bg-base)'), false)
   for (const selector of ['.pc-tabActive {', '.pc-button-primary {', '.pc-sendButton {', '.pc-dockMain svg {']) {
     const rule = clientSource.split('\n').find(line => line.includes(selector))
     assert.ok(rule, `missing style ${selector}`)
-    assert.ok(rule.includes('background:var(--dsw-alias-brand-primary)'), selector)
-    assert.ok(rule.includes('color:var(--dsw-alias-bg-base)'), selector)
+    assert.ok(rule.includes('color-mix(in srgb, var(--dsw-alias-brand-primary)'), selector)
+    assert.ok(rule.includes('color:var(--dsw-alias-label-primary)'), selector)
   }
+  const activeTab = clientSource.split('\n').find(line => line.includes('.pc-tabActive {'))
+  assert.ok(activeTab.includes('box-shadow:inset 0 0 0 1px'), 'active tab needs a non-fill selection cue')
 })
 
 test('controller completes a fake-audio voice turn, commits context only after playback, and releases resources on hangup', async () => {
