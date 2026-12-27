@@ -516,6 +516,16 @@ test('controller handles missing audio support and restores idle state cleanly',
   controller.dispose()
 })
 
+test('brand-filled controls use the current theme base color for their text', () => {
+  assert.equal(clientSource.includes('--dsw-alias-label-on-brand'), false)
+  for (const selector of ['.pc-tabActive {', '.pc-button-primary {', '.pc-sendButton {', '.pc-dockMain svg {']) {
+    const rule = clientSource.split('\n').find(line => line.includes(selector))
+    assert.ok(rule, `missing style ${selector}`)
+    assert.ok(rule.includes('background:var(--dsw-alias-brand-primary)'), selector)
+    assert.ok(rule.includes('color:var(--dsw-alias-bg-base)'), selector)
+  }
+})
+
 test('controller completes a fake-audio voice turn, commits context only after playback, and releases resources on hangup', async () => {
   const contexts = []
   const tracks = []

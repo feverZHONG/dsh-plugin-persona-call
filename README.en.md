@@ -1,10 +1,10 @@
 # Persona Call (persona-call)
 
-[中文](README.md) · Open-source DSH 0.x plugin · Current version **0.19.1**
+[中文](README.md) · Open-source DSH 0.x plugin · Current version **0.19.2**
 
-Have voice calls with characters inside DeepSeek Harness (DSH). The browser handles microphone capture, voice input, and playback; the Host uses DSH's `ctx.deepseekAuth` to call the official ASR, Messages, and TTS services. Not an npm package: install it as a DSH plugin from source. Currently targets Windows DSH Desktop `0.3.0-rc.5`.
+Have voice calls with characters inside DeepSeek Harness (DSH). The browser handles microphone capture, voice input, and playback; the Host uses DSH's `ctx.deepseekAuth` to call the official ASR, Messages, and TTS services. Not an npm package: install it as a DSH plugin from source. Currently targets Windows DSH Desktop `0.4.0-rc.1`.
 
-> **v0.19.1 (2026-12-26) open-source test release**: all 66 automated tests pass and the dial page was reloaded and visually checked in the real DSH desktop window. Real echo, long calls, TTS listening quality, model role-play, and key semantics still need real-use validation; a 0.x version is not a claim of reliable full-duplex maturity.
+> **v0.19.2 (2026-12-27) support DSH 0.4.0-rc.1**: `engines.dsh` moves from `^0.3.0-rc.5` to `^0.4.0-rc.1`, fixing the release rejection caused by the stale range. The removed `--dsw-alias-label-on-brand` token is replaced with the current `--dsw-alias-bg-base` theme token, restoring label contrast on selected tabs and other brand-filled controls in the dark theme. No feature, prompt, or storage change. All 67 automated tests pass; the plugin was reloaded and its dial page visually checked in the real DSH 0.4.0-rc.1 desktop window. Real echo, long calls, TTS listening quality, and model behavior still need live-use validation.
 
 ## Illustration
 
@@ -61,8 +61,8 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 | Item | Details |
 |:--|:--|
 | Package id | `@feverZHONG/dsh-plugin-persona-call` (code plugin: Host ESM + Web Client) |
-| Version | `0.19.1`, open-source 0.x; the npm-style id is a DSH package identifier, not an npm release |
-| Tested baseline | DSH `0.3.0-rc.5` Desktop (Windows), `engines.dsh: ^0.3.0-rc.5` |
+| Version | `0.19.2`, open-source 0.x; the npm-style id is a DSH package identifier, not an npm release |
+| Tested baseline | DSH `0.4.0-rc.1` Desktop (Windows), `engines.dsh: ^0.4.0-rc.1` |
 | Platform | Targets the DSH Desktop Web panel; other browsers/mobile unverified |
 | External services | The configured DSH deployment's DeepSeek ASR, Messages (`deepseek-flash`), TTS; optional official server-side search/read |
 | Runtime dependencies | No third-party npm/Host dependencies; `pinyin-pro@3.29.5` is an MIT browser build vendored in `client-src/vendor` |
@@ -71,8 +71,8 @@ Have voice calls with characters inside DeepSeek Harness (DSH). The browser hand
 
 ## Verification
 
-- **66 automated tests pass** (client 48 + host 18): call state machine and fake-audio interruption, live automatic-interjection switch, preset/generated opening/context, quick-confirm keys, T9 pinyin/contacts, window sizes, record search/title/backup import safety, credential boundaries, and Host routes.
-- **Real DSH desktop window:** v0.19.1 was reloaded and its dial page visually checked sharp, fixing the whole-page blur caused by a hook-order violation in v0.19.0.
+- **67 automated tests pass** (client 49 + host 18): call state machine and fake-audio interruption, live automatic-interjection switch, preset/generated opening/context, quick-confirm keys, T9 pinyin/contacts, window sizes, record search/title/backup import safety, credential boundaries, and Host routes.
+- **Real DSH desktop window:** v0.19.2 was reloaded and its dial page visually checked in DSH 0.4.0-rc.1; beyond the version declaration, label contrast on brand-filled controls in the dark theme was fixed.
 - Development probes used real DSH-authorized official ASR/Messages/TTS, lookup, and summary calls; those are historical diagnostics, not a continuous availability promise, and raw responses are not retained in this public repository.
 - **Not yet manually accepted:** real speaker/headphone echo and automatic-interruption thresholds, long-call stability, TTS listening continuity, touch and screen-reader behavior, Chinese input-method Enter, file-picker JSON import/export, model role-play and key interpretation, mobile/other OS. Fake-audio tests prove state and request boundaries only, not acoustics or model beliefs.
 
